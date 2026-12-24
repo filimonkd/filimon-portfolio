@@ -1,17 +1,25 @@
-import Header from './components/Layout/Header';
-import Main from './components/Layout/Main';
-import Footer from './components/Layout/Footer';
-import RingsImage from './components/Content/HeroSection/RingsImage';
+import Header from './components/Header';
+import Hero from './components/Hero';
+import Skills from './components/Skills';
+import Projects from './components/Projects';
+import Experience from './components/Experience';
+import Credentials from './components/Credentials';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
 
-function App() {
+export default function App() {
   return (
     <>
       <Header />
-      <Main />
+      <main>
+        <Hero />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Credentials />
+        <Contact />
+      </main>
       <Footer />
-      <RingsImage position='left-[-86%] md:left-[-35%] xl:left-[-7%] top-[15%] md:top-[10%] xl:top-[13%] z-[-10]' />
     </>
   );
 }
-
-export default App;
