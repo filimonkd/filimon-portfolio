@@ -53,7 +53,7 @@ export default function Contact() {
       <div className="grid gap-12 lg:grid-cols-[1fr_1.2fr]">
         <div className="space-y-5 text-lg leading-relaxed text-muted">
           <p>
-            I’m looking for full stack roles, remote or in Addis Ababa, and I take on freelance builds through FK Labs.
+            I’m looking for full stack roles, remote or in Addis Ababa, and I also take on freelance builds.
           </p>
           <p>Send me a message here or reach me on LinkedIn, and I’ll get back to you.</p>
           <ExternalLink

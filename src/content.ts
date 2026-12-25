@@ -5,7 +5,7 @@ export const profile = {
   location: 'Addis Ababa, Ethiopia',
   availability: 'Open to full stack roles, remote or in Addis Ababa',
   intro:
-    'I build web apps end to end with React, Node.js and MongoDB, and deploy them on AWS and Azure. I run FK Labs, where I build products and client sites, and I recently led the technical rollout of a national digital planning platform across government institutions.',
+    'I build web apps end to end with React, Node.js and MongoDB, and deploy them on AWS and Azure. I also build my own products and freelance client sites, and I recently led the technical rollout of a national digital planning platform across government institutions.',
   github: 'https://github.com/filimonkd',
   linkedin: 'https://www.linkedin.com/in/filimonkd',
 };
@@ -114,14 +114,6 @@ export const earlierWork = [
 ];
 
 export const experience = [
-  {
-    role: 'Founder & Full Stack Developer',
-    org: 'FK Labs',
-    period: '2025 – Present',
-    points: [
-      'Build web apps and e-commerce sites for clients and my own products, from requirements and system design through to deployment.',
-    ],
-  },
   {
     role: 'DPMES Technical Rollout Expert',
     org: 'National planning platform rollout',
